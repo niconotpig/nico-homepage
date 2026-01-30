@@ -1,2 +1,2 @@
 # nico-homepage
-page of stuff i have
+page of stuff i like
