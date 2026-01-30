@@ -1,2 +1,2 @@
 # nico-homepage
-i make a homepage for common things i do and stuff idrk
+page of stuff i have
